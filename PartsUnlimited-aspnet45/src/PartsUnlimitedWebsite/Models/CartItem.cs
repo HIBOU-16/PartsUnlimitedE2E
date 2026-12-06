@@ -5,7 +5,7 @@ namespace PartsUnlimited.Models
 {
     public class CartItem : ILineItem
     {   
-        // My Seconds change.
+        // My Seconds change .
         [Key]
         public int CartItemId { get; set; }
 

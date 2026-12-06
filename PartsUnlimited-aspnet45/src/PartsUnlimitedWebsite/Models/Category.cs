@@ -4,7 +4,8 @@ using System.ComponentModel.DataAnnotations;
 namespace PartsUnlimited.Models
 {
     public class Category
-    {
+    {   
+        // My Third change.
         public int CategoryId { get; set; }
 
         [Required]
